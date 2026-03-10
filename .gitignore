@@ -1,0 +1,17 @@
+*.hprof
+# Android / Gradle
+.gradle/
+build/
+app/build/
+
+# Local config
+local.properties
+
+# Heap dump
+*.hprof
+
+# Logs
+*.log
+
+# OS
+.DS_Store
